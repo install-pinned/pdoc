@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install pdoc from PyPI
-        uses: install-pinned/pdoc@99624f45d8722ae29f57bbf2acb725a3a283f4aa  # 16.0.0
+        uses: install-pinned/pdoc@f6ef3f2b91e6588714039877a5edbb7f78da027e  # 16.0.0
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
